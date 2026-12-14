@@ -1,0 +1,6 @@
+mAP50 = 0.8065258592866758
+The most confused class is "Without Helmets". It has 88% recall which means 88%(144 out of 163)
+true instances were predicted correctly, 7% were classified as "With Helmets" and 5% were 
+classified as background. Plus 59% of the background cases were classified as "Without Helmets".
+
+The only error I got was wrong file locations and that got sorted easily so no considerable errors.
