@@ -1,0 +1,2 @@
+mAP50: 0.7852
+Most confused class: Without Helmet (44 true Without Helmet missed as background and 43 background false positives, vs 37/38 for With Helmet; 7 With Helmet vs 6 Without Helmet swapped).
