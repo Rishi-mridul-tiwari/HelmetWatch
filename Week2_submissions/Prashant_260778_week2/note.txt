@@ -1,0 +1,7 @@
+mAP50: 77.69%.
+
+The With Helmet class gets confused more often, 15 objects misclassified as Without Helmet, compared to 8 in the opposite direction.
+
+Error: AttributeError because `model.trainer` was None after reloading `best.pt`.
+
+Fix: Used the dataset's `data.yaml` file with `model.val()` to evaluate the trained model again.
