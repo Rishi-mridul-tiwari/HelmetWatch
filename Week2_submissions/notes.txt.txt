@@ -1,0 +1,12 @@
+HelmetWatch - Week 2 Results
+
+Model: YOLO26n
+Training epochs: 30
+Classes: With Helmet, Without Helmet, licence
+
+Precision: 84.55%
+Recall: 82.50%
+mAP50: 85.42%
+mAP50-95: 50.95%
+
+The model detected helmeted and unhelmeted riders in the test image. The confusion matrix showed false-positive detections, particularly for the Without Helmet class. Further improvements could focus on reducing false positives and improving bounding-box localization.
