@@ -1,0 +1,8 @@
+ mAP50 
+all            		 0.684     
+With Helmet           	 0.856             
+Without Helmet           0.511
+
+
+
+When I was testing the image with three riders with no one wearing helmet, it was only able to recognise 2 then I reduced conf and checked for different value it recognised the 3rd rider at conf = 0.10. Testing 3rd image where there were many riders conf = 0.25 only recognised one rider I tried different values of conf reducing it significantly were increasing number of detections but the confidence percentage was decreasing.
