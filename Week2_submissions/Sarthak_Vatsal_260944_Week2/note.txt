@@ -1,0 +1,4 @@
+Model: YOLO26n trained for 30 (+5 test epoch) epochs on the Helmet - No helmet detection dataset (1.91k images).
+Overall mAP50 = 0.792 (with_helmet: 0.757, without_helmet: 0.826).
+Confusion Matrix Analysis: The "without_helmet" class was confused the most with "with_helmet" (72 instances / 14% misclassified as with_helmet, compared to only 31 / 7% the other way).
+Issue Encountered & Fix: Faced a FileNotFoundError during inference because an uploaded image wasn't registered/matched at the expected /content/ path.
