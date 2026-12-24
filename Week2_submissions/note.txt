@@ -1,0 +1,5 @@
+Video used: traffic.mp4, approximately 8.2 seconds (246 frames).
+Riders counted: 4; possible no-helmet: 1.
+Settings: CONF=0.4 and MIN_FRAMES=5, to filter low-confidence detections and very short tracks.
+Mistake observed: Rider ID 20 was classified as both helmet and without-helmet in different frames; majority voting resolved the final label.
+Error encountered: The lap dependency was initially missing; Ultralytics installed lap 0.5.14, allowing ByteTrack to work.
